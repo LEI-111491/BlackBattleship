@@ -1,0 +1,264 @@
+{
+  "id": "e1112860-5679-4a1b-9c2d-000000000001",
+  "version": "2.0",
+  "name": "TestSuite_111286",
+  "url": "https://papergames.io",
+  "tests": [
+    {
+      "id": "e1112860-5679-4a1b-9c2d-000000000005",
+      "name": "UserStoryTest5",
+      "commands": [
+        {
+          "id": "us5-cmd-1",
+          "comment": "Abrir a página principal do jogo Battleship",
+          "command": "open",
+          "target": "/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us5-cmd-2",
+          "comment": "Definir tamanho da janela do browser",
+          "command": "setWindowSize",
+          "target": "1366x900",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us5-cmd-3",
+          "comment": "Deslocar a página até à secção das regras do jogo",
+          "command": "waitForElementVisible",
+          "target": "css=div.cms-content",
+          "targets": [
+            ["css=div.cms-content", "css:finder"],
+            ["xpath=//div[contains(@class,'cms-content')]", "xpath:position"]
+          ],
+          "value": "10000"
+        },
+        {
+          "id": "us5-cmd-4",
+          "comment": "Verificar que o título 'Rules of Battleship game online' está visível",
+          "command": "assertElementPresent",
+          "target": "xpath=//div[contains(@class,'cms-content')]//h2[contains(.,'Rules of Battleship game online')]",
+          "targets": [
+            ["xpath=//div[contains(@class,'cms-content')]//h2[contains(.,'Rules of Battleship game online')]", "xpath:position"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us5-cmd-5",
+          "comment": "Verificar que o texto das regras inclui o objetivo e a forma de jogar",
+          "command": "assertText",
+          "target": "css=div.cms-content",
+          "targets": [
+            ["css=div.cms-content", "css:finder"]
+          ],
+          "value": "*10x10 grid*wins the game*"
+        }
+      ]
+    },
+    {
+      "id": "e1112860-5679-4a1b-9c2d-000000000006",
+      "name": "UserStoryTest6",
+      "commands": [
+        {
+          "id": "us6-cmd-1",
+          "comment": "Abrir a página principal do jogo Battleship",
+          "command": "open",
+          "target": "/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us6-cmd-2",
+          "comment": "Definir tamanho da janela do browser",
+          "command": "setWindowSize",
+          "target": "1366x900",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us6-cmd-3",
+          "comment": "Clicar no botão 'Play with a friend' para criar partida privada",
+          "command": "click",
+          "target": "xpath=//button[contains(.,'Play with a friend')]",
+          "targets": [
+            ["xpath=//button[contains(.,'Play with a friend')]", "xpath:position"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us6-cmd-4",
+          "comment": "Introduzir o nickname do jogador no modal de entrada",
+          "command": "type",
+          "target": "css=input[placeholder='Nickname']",
+          "targets": [
+            ["css=input[placeholder='Nickname']", "css:finder"]
+          ],
+          "value": "Player111286"
+        },
+        {
+          "id": "us6-cmd-5",
+          "comment": "Clicar no botão 'Continue' para gerar a sala e o link de convite",
+          "command": "click",
+          "target": "xpath=//button[normalize-space()='Continue']",
+          "targets": [
+            ["xpath=//button[normalize-space()='Continue']", "xpath:position"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us6-cmd-6",
+          "comment": "Aguardar que o componente de convite apresente o link partilhável",
+          "command": "waitForElementVisible",
+          "target": "css=app-copy-text .copy-text",
+          "targets": [
+            ["css=app-copy-text .copy-text", "css:finder"]
+          ],
+          "value": "10000"
+        },
+        {
+          "id": "us6-cmd-7",
+          "comment": "Clicar no link de convite para o copiar para a área de transferência",
+          "command": "click",
+          "target": "css=app-copy-text .copy-text",
+          "targets": [
+            ["css=app-copy-text .copy-text", "css:finder"]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "e1112860-5679-4a1b-9c2d-000000000007",
+      "name": "UserStoryTest7",
+      "commands": [
+        {
+          "id": "us7-cmd-1",
+          "comment": "Abrir a página principal do jogo Battleship",
+          "command": "open",
+          "target": "/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us7-cmd-2",
+          "comment": "Definir tamanho da janela do browser",
+          "command": "setWindowSize",
+          "target": "1366x900",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us7-cmd-3",
+          "comment": "Clicar no botão 'Play online with a random player'",
+          "command": "click",
+          "target": "xpath=//button[contains(.,'Play online with a random player')]",
+          "targets": [
+            ["xpath=//button[contains(.,'Play online with a random player')]", "xpath:position"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us7-cmd-4",
+          "comment": "Introduzir o nickname do jogador no modal de entrada",
+          "command": "type",
+          "target": "css=input[placeholder='Nickname']",
+          "targets": [
+            ["css=input[placeholder='Nickname']", "css:finder"]
+          ],
+          "value": "Player111286"
+        },
+        {
+          "id": "us7-cmd-5",
+          "comment": "Clicar no botão 'Continue' para iniciar a procura de adversário online",
+          "command": "click",
+          "target": "xpath=//button[normalize-space()='Continue']",
+          "targets": [
+            ["xpath=//button[normalize-space()='Continue']", "xpath:position"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us7-cmd-6",
+          "comment": "Verificar que o jogo entra na fila de espera online ou inicia a sala de jogo",
+          "command": "waitForElementPresent",
+          "target": "css=main",
+          "targets": [
+            ["css=main", "css:finder"]
+          ],
+          "value": "10000"
+        }
+      ]
+    },
+    {
+      "id": "e1112860-5679-4a1b-9c2d-000000000019",
+      "name": "UserStoryTest19",
+      "commands": [
+        {
+          "id": "us19-cmd-1",
+          "comment": "Abrir a página inicial do papergames.io",
+          "command": "open",
+          "target": "/en/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us19-cmd-2",
+          "comment": "Definir tamanho da janela do browser",
+          "command": "setWindowSize",
+          "target": "1366x900",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us19-cmd-3",
+          "comment": "Aguardar que a lista de jogos na página inicial fique visível",
+          "command": "waitForElementVisible",
+          "target": "css=div.game-item a[href*='/battleship']",
+          "targets": [
+            ["css=div.game-item a[href*='/battleship']", "css:finder"]
+          ],
+          "value": "10000"
+        },
+        {
+          "id": "us19-cmd-4",
+          "comment": "Clicar no cartão do jogo Battleship na lista de jogos",
+          "command": "click",
+          "target": "css=div.game-item a[href*='/battleship']",
+          "targets": [
+            ["css=div.game-item a[href*='/battleship']", "css:finder"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us19-cmd-5",
+          "comment": "Verificar que a página do jogo Battleship abriu corretamente",
+          "command": "waitForElementVisible",
+          "target": "css=h1.area-title",
+          "targets": [
+            ["css=h1.area-title", "css:finder"]
+          ],
+          "value": "10000"
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "e1112860-5679-4a1b-9c2d-000000000000",
+      "name": "Default Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "e1112860-5679-4a1b-9c2d-000000000005",
+        "e1112860-5679-4a1b-9c2d-000000000006",
+        "e1112860-5679-4a1b-9c2d-000000000007",
+        "e1112860-5679-4a1b-9c2d-000000000019"
+      ]
+    }
+  ],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
