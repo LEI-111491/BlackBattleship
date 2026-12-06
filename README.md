@@ -1,5 +1,7 @@
 # BlackBattleship
 
+**Vídeo de demonstração:** https://youtu.be/A9_2mWJo4Uk
+
 Projeto da Ficha laboratorial nº 5 de Engenharia de Software (2026/2027): testes de caixa-preta (aceitação) com Selenium WebDriver, Selenide e Allure Report, seguindo o padrão Page Object Model.
 
 O sistema em teste é o jogo de batalha naval online em <https://papergames.io/en/battleship>.
