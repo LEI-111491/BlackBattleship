@@ -61,6 +61,17 @@
       "targets": [],
       "value": ""
     }, {
+      "id": "aa463799-bbd6-450b-9531-284ee44cf7e2",
+      "comment": "Aceita cookies",
+      "command": "click",
+      "target": "css=.fc-cta-consent > .fc-button-label",
+      "targets": [
+        ["css=.fc-cta-consent > .fc-button-label", "css:finder"],
+        ["xpath=//button/p", "xpath:position"],
+        ["xpath=//p[contains(.,'Consent')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
       "id": "3a5ed004-e049-4a3b-9c10-add79ebe8455",
       "comment": "Verifiquei o breadcrumb da loja de moedas",
       "command": "assertText",

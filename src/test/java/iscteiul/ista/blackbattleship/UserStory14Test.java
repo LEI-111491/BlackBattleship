@@ -1,11 +1,11 @@
-package iscteiul.ista.blackbattleship;// package ...;  // o mesmo package da UserStory14, se existir
+package iscteiul.ista.blackbattleship;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -22,10 +22,10 @@ class UserStory14Test {
     private WebDriver driver;
     private UserStory14 page;
 
-    /** Inicializa o browser Chrome e o Page Object antes de cada teste. */
+    /** Inicializa o browser Firefox e o Page Object antes de cada teste. */
     @BeforeEach
     void setUp() {
-        driver = new ChromeDriver();
+        driver = new FirefoxDriver();
         driver.manage().window().maximize();
         page = new UserStory14(driver);
     }
