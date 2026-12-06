@@ -1,0 +1,91 @@
+{
+  "id": "daeea4ed-76d1-4d87-b2d7-fc723426142e",
+  "version": "2.0",
+  "name": "TestSuite_111491",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [{
+    "id": "3f42cbc7-13f0-472d-9445-f14807c8a552",
+    "name": "UserStoryTest1",
+    "commands": [{
+      "id": "d1d74e8b-0a55-4ec6-a65e-cfd5e8516ae4",
+      "comment": "abrir a página da batalha naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "70462a24-aee2-4e03-9d87-8f15c07c8781",
+      "comment": "definir o tamanho da janela do browser",
+      "command": "setWindowSize",
+      "target": "1111x692",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "48c2c864-a51d-4c45-a794-e445bb35b2ea",
+      "comment": "aceitar os cookies do site",
+      "command": "click",
+      "target": "css=.fc-cta-consent > .fc-button-label",
+      "targets": [
+        ["css=.fc-cta-consent > .fc-button-label", "css:finder"],
+        ["xpath=//button/p", "xpath:position"],
+        ["xpath=//p[contains(.,'Consent')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ef8b2db4-0f95-41b2-bbdd-fd1f897b8d85",
+      "comment": "escolher jogar contra o robot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7b5bbb60-7a68-4e8b-9161-3bbf1cb3d244",
+      "comment": "escrever o nickname Tomas111491",
+      "command": "type",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "Tomas111491"
+    }, {
+      "id": "193712af-447a-4b59-b9a0-62238237d53e",
+      "comment": "confirmar o nickname escolhido",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "a71f7879-920b-49ca-987e-8c8e83bf58dd",
+      "comment": "verificar que o nickname aparece no ecrã da partida",
+      "command": "assertText",
+      "target": "css=.text-end > .text-truncate",
+      "targets": [
+        ["css=.text-end > .text-truncate", "css:finder"],
+        ["xpath=//div[2]/span", "xpath:position"]
+      ],
+      "value": "Tomas111491"
+    }]
+  }],
+  "suites": [{
+    "id": "09c5d5d5-4176-403e-a06a-2dc21f2f9271",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
