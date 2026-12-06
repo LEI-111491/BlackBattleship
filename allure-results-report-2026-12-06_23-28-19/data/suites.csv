@@ -1,8 +1,0 @@
-"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","28468","search()","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.MainPageTest","iscteiul.ista.blackbattleship.MainPageTest","search"
-"","14530","US15: a loja mostra os pacotes de moedas com preço","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.UserStory15Test","iscteiul.ista.blackbattleship.UserStory15Test","mostraPacotesDeMoedasComPreco"
-"","5557","navigationToAllTools()","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.MainPageTest","iscteiul.ista.blackbattleship.MainPageTest","navigationToAllTools"
-"","53010","US14: utilizador não autenticado não vê o histórico de partidas","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.UserStory14Test","iscteiul.ista.blackbattleship.UserStory14Test","utilizadorNaoAutenticadoNaoVeHistorico"
-"","13631","US18: a página do Plus mostra preços e botão de subscrição","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.UserStory18Test","iscteiul.ista.blackbattleship.UserStory18Test","mostraPrecoEBotaoDeSubscricaoPlus"
-"","15532","US16: a loja mostra os avatares disponíveis","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.UserStory16Test","iscteiul.ista.blackbattleship.UserStory16Test","mostraAvataresDisponiveis"
-"","4236","toolsMenu()","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.MainPageTest","iscteiul.ista.blackbattleship.MainPageTest","toolsMenu"
