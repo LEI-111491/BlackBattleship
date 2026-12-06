@@ -1,0 +1,222 @@
+{
+  "id": "f6c1178e-b42f-45e6-91db-0301d71cd316",
+  "version": "2.0",
+  "name": "TestSuite_129844",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "0a723663-c3b2-4d57-90f1-116b25921495",
+    "name": "UserStoryTest14",
+    "commands": [{
+      "id": "9d8c1eaa-a05c-470b-95f7-a5263858c371",
+      "comment": "Abri a página do histórido de Battleships",
+      "command": "open",
+      "target": "/en/match-history?gameType=Battleships",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "825ebb89-d30a-4394-a8f4-cf3567a7c321",
+      "comment": "Defini a dimensão da janela",
+      "command": "setWindowSize",
+      "target": "1200x800",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d71bce3e-f43a-4fb7-8210-5e7c8e70b0a6",
+      "comment": "Verifiquei a mensagem de não autenticado",
+      "command": "assertText",
+      "target": "css=.h3",
+      "targets": [
+        ["css=.h3", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'You are not authenticated')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "dfe371fa-3563-4fcc-914c-53bcf1eba83e",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=.btn",
+      "targets": [
+        ["css=.btn", "css:finder"],
+        ["xpath=//span/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Login')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "356a1192-6107-47d4-9aa0-ceec3902f1ab",
+    "name": "UserStoryTest15",
+    "commands": [{
+      "id": "b33258ef-f0e6-4778-a91a-02c68ddfe882",
+      "comment": "Abri a página de moedas virtuais",
+      "command": "open",
+      "target": "/en/shop/virtual-coins",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "30052ff4-042d-4a41-a445-bdaad201ff9e",
+      "comment": "Defini a dimensão da janela",
+      "command": "setWindowSize",
+      "target": "1200x800",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3a5ed004-e049-4a3b-9c10-add79ebe8455",
+      "comment": "Verifiquei o breadcrumb da loja de moedas",
+      "command": "assertText",
+      "target": "css=.xng-breadcrumb-trail",
+      "targets": [
+        ["css=.xng-breadcrumb-trail", "css:finder"],
+        ["xpath=//li[3]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Coins')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "e9577590-7f72-4546-9ed4-66f8cb565d8a",
+      "comment": "Verifiquei o preço do primeiro pacote",
+      "command": "assertText",
+      "target": "css=app-currency-product:nth-child(1) .btn",
+      "targets": [
+        ["css=app-currency-product:nth-child(1) .btn", "css:finder"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f444250a-88e0-4905-bad8-3cb619780a3b",
+      "comment": "Verifiquei que o pacote maior existe",
+      "command": "assertElementPresent",
+      "target": "css=app-currency-product:nth-child(6) .btn",
+      "targets": [
+        ["css=app-currency-product:nth-child(6) .btn", "css:finder"],
+        ["xpath=//app-currency-product[6]/div/div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "ec462784-f1e7-445f-8ecf-e128d7cd8d6e",
+    "name": "UserStoryTest16",
+    "commands": [{
+      "id": "26b0f087-4b17-456c-9426-4dc2f21eb50c",
+      "comment": "Abri a loja de avatares",
+      "command": "open",
+      "target": "/en/shop/avatars",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6741fa47-a727-41d3-b8c8-8d8375b8608c",
+      "comment": "Defini a dimensão da janela",
+      "command": "setWindowSize",
+      "target": "1200x800",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "558ba962-0f47-432a-b633-3b25c579cc4b",
+      "comment": "Verifiquei o breadcrumb da loja de avatares",
+      "command": "assertText",
+      "target": "css=.xng-breadcrumb-trail",
+      "targets": [
+        ["css=.xng-breadcrumb-trail", "css:finder"],
+        ["xpath=//li[3]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Monsters')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "5495aa6b-44f2-4679-ad41-7c85489006ca",
+      "comment": "Verifiquei o separador premium",
+      "command": "assertElementPresent",
+      "target": "id=mat-tab-group-serverApp0-label-0",
+      "targets": [
+        ["id=mat-tab-group-serverApp0-label-0", "id"],
+        ["css=#mat-tab-group-serverApp0-label-0", "css:finder"],
+        ["xpath=//div[@id='mat-tab-group-serverApp0-label-0']", "xpath:attributes"],
+        ["xpath=//div[2]/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "68859602-9091-452b-b986-59ab25dfe2c7",
+      "comment": "Verifiquei o separador Veteran",
+      "command": "assertElementPresent",
+      "target": "id=mat-tab-group-serverApp0-label-1",
+      "targets": [
+        ["id=mat-tab-group-serverApp0-label-1", "id"],
+        ["css=#mat-tab-group-serverApp0-label-1", "css:finder"],
+        ["xpath=//div[@id='mat-tab-group-serverApp0-label-1']", "xpath:attributes"],
+        ["xpath=//div/div/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a3a645ff-a590-48ff-a401-be4cc245ae47",
+      "comment": "Verifiquei que há avatares listados",
+      "command": "assertElementPresent",
+      "target": "css=.h-100:nth-child(1) > .h-100 > .funky",
+      "targets": [
+        ["css=.h-100:nth-child(1) > .h-100 > .funky", "css:finder"],
+        ["xpath=//mat-tab-body[@id='mat-tab-group-serverApp0-content-0']/div/div/app-avatar-product/div/div[2]", "xpath:idRelative"],
+        ["xpath=//app-avatar-product/div/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "aa5d53e6-d127-4105-805e-69cea21258ac",
+    "name": "UserStoryTest18",
+    "commands": [{
+      "id": "d7dccd52-8bc6-4fd2-b037-94974d11d355",
+      "comment": "Abri a página de preços do Plus",
+      "command": "open",
+      "target": "/en/pricing/plus",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b76489c8-e0a7-449f-b600-d28bf05823e5",
+      "comment": "Defini a dimensão da janela",
+      "command": "setWindowSize",
+      "target": "1200x800",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f49a18a9-39c5-4c9c-9509-c0d2e83a64cb",
+      "comment": "Verifiquei o título da subscrição",
+      "command": "assertText",
+      "target": "css=.h2",
+      "targets": [
+        ["css=.h2", "css:finder"],
+        ["xpath=//h2", "xpath:position"],
+        ["xpath=//h2[contains(.,'Plus')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "d96a65a2-0a14-43ec-a643-31d7f480be9a",
+      "comment": "Verifiquei a linha de preços",
+      "command": "assertText",
+      "target": "css=.lead:nth-child(3)",
+      "targets": [
+        ["css=.lead:nth-child(3)", "css:finder"],
+        ["xpath=//p", "xpath:position"],
+        ["xpath=//p[contains(.,'$69 a year, or $9.95 a month')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "61cd293b-7c42-4460-9719-27ec1e0a146f",
+      "comment": "Verifiquei o botão de subscrição",
+      "command": "assertElementPresent",
+      "target": "css=.btn",
+      "targets": [
+        ["css=.btn", "css:finder"],
+        ["xpath=//button[@type='button']", "xpath:attributes"],
+        ["xpath=//div/div/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Get Plus')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "9ea52145-88b4-4c68-b40c-b22f98327f86",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["0a723663-c3b2-4d57-90f1-116b25921495"]
+  }],
+  "urls": [],
+  "plugins": []
+}
