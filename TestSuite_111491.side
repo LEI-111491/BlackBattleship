@@ -161,6 +161,104 @@
       ],
       "value": ""
     }]
+  }, {
+    "id": "7e465382-73f3-4ece-b09d-f0ac1ce8c9c1",
+    "name": "UserStoryTest3",
+    "commands": [{
+      "id": "20123b22-3f07-4536-b077-c411f05b1aa0",
+      "comment": "abrir a página da batalha naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9c940a35-61db-45fa-b364-e4cc61aee9c1",
+      "comment": "definir o tamanho da janela do browser",
+      "command": "setWindowSize",
+      "target": "764x692",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9c3e8598-2d20-42f8-bc70-a3a8e91dad67",
+      "comment": "aceitar os cookies do site",
+      "command": "click",
+      "target": "css=.fc-cta-consent > .fc-button-label",
+      "targets": [
+        ["css=.fc-cta-consent > .fc-button-label", "css:finder"],
+        ["xpath=//button/p", "xpath:position"],
+        ["xpath=//p[contains(.,'Consent')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "67a079b9-7eb0-4589-85a1-7126b6812e0e",
+      "comment": "escolher jogar contra o robot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"],
+        ["xpath=//span[contains(.,'Play vs robot')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "96e17469-1751-4432-a749-88e9f57d84b6",
+      "comment": "escrever o nickname Tomas111491",
+      "command": "type",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "Tomas111491"
+    }, {
+      "id": "e4936a5a-88ae-4357-afa1-ae62264b4cf9",
+      "comment": "confirmar o nickname escolhido",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "16943106-bebf-4655-be77-2c7c0c6f480f",
+      "comment": "verificar que os navios já estão colocados",
+      "command": "assertElementPresent",
+      "target": "css=.cell-6-2 > .magictime",
+      "targets": [
+        ["css=.cell-6-2 > .magictime", "css:finder"],
+        ["xpath=//table[@id='board_6b15af048e662dd0c68215d1']/tr[7]/td[3]/div", "xpath:idRelative"],
+        ["xpath=//td[3]/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6cd3e8ce-fe61-4ed5-99d5-010c0c0e48fb",
+      "comment": "verificar que a partida começou e posso atacar",
+      "command": "assertText",
+      "target": "css=.attack-text",
+      "targets": [
+        ["css=.attack-text", "css:finder"],
+        ["xpath=//div[@id='battleships']/div[2]/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div", "xpath:position"]
+      ],
+      "value": "Attack your opponent!"
+    }, {
+      "id": "847c5ab7-5806-4d62-90cf-0975ecd066c2",
+      "comment": "verificar que aparece o tabuleiro dos meus navios",
+      "command": "assertText",
+      "target": "css=.current-player .header",
+      "targets": [
+        ["css=.current-player .header", "css:finder"],
+        ["xpath=//div[@id='battleships']/div/div/div", "xpath:idRelative"],
+        ["xpath=//div/div/div/div/div", "xpath:position"]
+      ],
+      "value": "Your boats"
+    }]
   }],
   "suites": [{
     "id": "09c5d5d5-4176-403e-a06a-2dc21f2f9271",
